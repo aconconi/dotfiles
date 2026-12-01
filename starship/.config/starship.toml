@@ -635,11 +635,11 @@ format = '\([$state]($style)\) '
 disabled = true
 
 [hostname]
-ssh_only = true
+ssh_only = false
 ssh_symbol = "🌐 "
 trim_at = "."
 detect_env_vars = []
-format = "[$ssh_symbol$hostname]($style) in "
+format = "[\\[$ssh_symbol$hostname\\]]($style) "
 style = "green dimmed bold"
 disabled = false
 
