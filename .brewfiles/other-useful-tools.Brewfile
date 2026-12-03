@@ -30,3 +30,4 @@ brew "mermaid-cli"  # Generate diagrams from Mermaid text
 brew "wildmason/tap/prosaic" # Writer-focused terminal app for long-form Markdown
 brew "silicon"      # Create images of source code snippets (Rust)
 brew "usbtree"      # Live USB device tree in your terminal
+brew "lsusb"        # List USB devices, just like the Linux lsusb command
