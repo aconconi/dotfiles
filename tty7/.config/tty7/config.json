@@ -98,8 +98,8 @@
   "ssh_warn_on_close": false,
   "shell_frecency": {
     "zsh": {
-      "count": 12,
-      "last_used": 1795533633
+      "count": 15,
+      "last_used": 1796404120
     },
     "fish": {
       "count": 12,
@@ -114,21 +114,21 @@
       "count": 4,
       "last_used": 1795776745
     },
-    "codex": {
+    "opencode": {
       "count": 1,
-      "last_used": 1794496433
-    },
-    "claude": {
-      "count": 12,
-      "last_used": 1795702391
+      "last_used": 1793697158
     },
     "copilot": {
       "count": 13,
       "last_used": 1795776406
     },
-    "opencode": {
+    "claude": {
+      "count": 12,
+      "last_used": 1795702391
+    },
+    "codex": {
       "count": 1,
-      "last_used": 1793697158
+      "last_used": 1794496433
     }
   },
   "worktree_setup_trust": {},
